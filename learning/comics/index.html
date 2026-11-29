@@ -1,50 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-C4CLFYTCT5"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C4CLFYTCT5');</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comics | Dr. Fatou Ndiaye MBODJI</title>
-<meta name="description" content="Short illustrated stories about functional analysis.">
-<link rel="canonical" href="https://fatoumbodji.github.io/learning/comics/">
-<link rel="alternate" hreflang="en" href="https://fatoumbodji.github.io/learning/comics/">
-<link rel="alternate" hreflang="fr" href="https://fatoumbodji.github.io/fr/learning/comics/">
-<link rel="alternate" hreflang="x-default" href="https://fatoumbodji.github.io/learning/comics/">
-<meta name="theme-color" content="#123B2C">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Comics | Dr. Fatou Ndiaye MBODJI">
-<meta property="og:description" content="Short illustrated stories about functional analysis.">
-<meta property="og:url" content="https://fatoumbodji.github.io/learning/comics/">
-<meta property="og:locale" content="en_GB">
-<meta property="og:image" content="https://fatoumbodji.github.io/assets/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://fatoumbodji.github.io/#person", "name": "Dr. Fatou Ndiaye MBODJI", "jobTitle": "Product & Digital Delivery Specialist", "url": "https://fatoumbodji.github.io/", "image": "https://fatoumbodji.github.io/assets/fatou-ndiaye-mbodji.jpg", "sameAs": ["https://www.linkedin.com/in/fatou-ndiaye-mbodji-131728228/", "https://orcid.org/0000-0001-8172-0752", "https://scholar.google.com/citations?user=H7CPdfoAAAAJ", "https://orbilu.uni.lu/profile?uid=50036437"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500;600&amp;family=Baloo+2:wght@600;800&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
-<link rel="icon" href="../../favicon.ico" sizes="48x48">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Welcome Popup… But Where?</title>
+<style>
+:root{--bg:#eaf1fb;--panel:#fff;--ink:#14213d;--navy:#0f2a5c;--yel:#ffd84a;--yelbg:#fff3b8;--line:#0f2a5c;--bub:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1428;--panel:#13213f;--ink:#eef3ff;--bub:#1c2d52;--yelbg:#4a3f10;--line:#7fa2e8}}
+:root[data-theme="dark"]{--bg:#0b1428;--panel:#13213f;--ink:#eef3ff;--bub:#1c2d52;--yelbg:#4a3f10;--line:#7fa2e8}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.5 system-ui,system-ui,sans-serif}
+header{background:var(--navy);color:#fff;padding:1.2rem 1rem;text-align:center}
+h1{font:800 clamp(1.6rem,6vw,2.6rem)/1.1 system-ui,system-ui,sans-serif;margin:0}
+h1 em{color:var(--yel);font-style:normal}
+header p{margin:.3rem 0 0;opacity:.9}
+.bar{display:flex;gap:.5rem;justify-content:center;align-items:center;flex-wrap:wrap;padding:.8rem 1rem}
+.bar button{font:700 1rem system-ui,sans-serif;min-height:44px;min-width:64px;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:var(--yel);color:#14213d}
+button:focus-visible,summary:focus-visible{outline:3px solid #e0501f;outline-offset:2px}
+.note{max-width:60ch;margin:0 auto;padding:0 1rem;text-align:center;font-size:.95rem}
+main{max-width:1100px;margin:0 auto;padding:1rem;display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:800px){main{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+.panel{background:var(--panel);border:3px solid var(--line);border-radius:10px;padding:.9rem;position:relative}
+.panel>h2{position:absolute;top:-.8rem;left:-.5rem;margin:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:#fff;border:2px solid #fff;display:grid;place-items:center;font:800 1.1rem system-ui,sans-serif}
+.b{background:var(--bub);border:2px solid var(--line);border-radius:18px;padding:.6rem .9rem;margin:.5rem 0 .9rem;position:relative}
+.b:after{content:"";position:absolute;bottom:-11px;left:var(--tx,2.5rem);border:9px solid transparent;border-top-color:var(--line);border-bottom:0}
+.b b{display:block;font-size:.8rem;color:var(--navy);opacity:.85}
+:root[data-theme="dark"] .b b,@media (prefers-color-scheme:dark){.b b{color:var(--yel)}}
+.why b{display:block;font-size:.8rem}
+.why{margin-top:.8rem!important;background:var(--yelbg);border:2px solid var(--line);border-radius:14px;padding:.6rem .9rem;margin:.5rem 0}
+.scr{flex:1 1 11rem;max-width:15rem;margin:0 .5rem .6rem}
+.scr .lbl{font-size:.75rem;font-weight:700;text-align:center;margin-bottom:.25rem}
+.scr .win{background:#10182b;border:3px solid #10182b;border-radius:8px 8px 0 0}
+.scr .win i{display:block;color:#9fb3d9;font:700 .7rem system-ui,sans-serif;padding:.1rem .4rem;font-style:normal}
+.scr .win div{background:#fff;color:#14213d;padding:.6rem;text-align:center;font-weight:700;border-radius:4px;border:2px solid #2e8b57}
+.scr .base{height:9px;background:#9aa7c0;border-radius:0 0 12px 12px;margin:0 -8px}
+.sp{display:inline-block;padding:.2rem .6rem;border-radius:6px;margin:.1rem}
+.row{display:flex;justify-content:space-around;align-items:flex-end;gap:.3rem;border-bottom:4px solid var(--line);margin-top:.4rem}
+.ch{width:clamp(64px,18vw,104px);height:auto}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;border-bottom:4px solid var(--line);margin-top:.4rem}
+@media(min-width:700px){.cols{grid-template-columns:repeat(4,1fr)}}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.col .b{width:100%}
+.row.hs{justify-content:flex-start;gap:1rem}
+.wl{display:block;margin-top:.4rem}
+.plan{display:flex;align-items:center;gap:.6rem;font-weight:800;margin:.4rem 0}
+.plan span{padding:.3rem .8rem;border-radius:8px}
+.fr{background:#7e93b8;color:#fff}.pr{background:#f5a623;color:#14213d}
+.board{background:#1d4a3a;color:#fff;border-radius:10px;padding:.8rem 1rem}
+.board h3{color:var(--yel);font:800 1.4rem system-ui,sans-serif;margin:0}
+.board ul{list-style:none;padding:0;margin:.4rem 0}.board li:before{content:"✔ ";color:var(--yel)}
+.cta{background:var(--navy);color:#fff;border-radius:10px;padding:.8rem 1rem;font:800 1.2rem/1.3 system-ui,sans-serif;margin-top:.7rem;text-align:center}
+.cta em{color:var(--yel);font-style:normal}
+details{max-width:900px;margin:1rem auto 2rem;padding:0 1rem}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+details ol{padding-left:1.2rem}
+.sr{position:absolute;left:-9999px}
+</style>
 </head>
-<body class="">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="bar">
-<a class="brand" href="../../">Dr. F. N. MBODJI</a>
-<button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main navigation"><ul class="main-menu"><li><a class="top-link" href="../../">Home</a></li><li class="has-sub"><a class="top-link" href="../../about/">About &amp; Expertise</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub0" aria-label="Submenu About &amp; Expertise"></button><ul class="sub" id="sub0"><li><a href="../../about/">Professional Profile</a></li><li><a href="../../about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../about/business-analysis/">Business Analysis</a></li><li><a href="../../about/ai-software/">AI &amp; Software Engineering</a></li><li><a href="../../about/experience/">Professional Experience</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../projects/">Projects</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub1" aria-label="Submenu Projects"></button><ul class="sub" id="sub1"><li><a href="../../projects/product/">Product &amp; Software</a></li><li><a href="../../projects/ai/">AI &amp; LLM Applications</a></li><li><a href="../../projects/fintech/">FinTech &amp; Digital Solutions</a></li><li><a href="../../projects/technical/">Technical Contributions</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../research/">Research &amp; Insights</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub2" aria-label="Submenu Research &amp; Insights"></button><ul class="sub" id="sub2"><li><a href="../../research/publications/">Scientific Publications</a></li><li><a href="../../research/research-projects/">Research Projects</a></li><li><a href="../../research/events/">Events &amp; Insights</a></li><li><a href="../../research/articles/">Articles &amp; Reflections</a></li></ul></li><li class="has-sub active"><a class="top-link" href="../../learning/">Learning &amp; Training</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub3" aria-label="Submenu Learning &amp; Training"></button><ul class="sub" id="sub3"><li><a href="../../learning/functional-analysis/">Deliverables Overview</a></li><li><a href="../../learning/requirements/">Functional Requirements</a></li><li><a href="../../learning/bpmn/">Process Modelling (BPMN)</a></li><li><a href="../../learning/testing-uat/">Testing &amp; UAT</a></li><li><a href="../../learning/comics/" aria-current="page">Comics</a></li></ul></li><li><a class="top-link" href="../../contact/">Contact</a></li></ul></nav>
-<div class="lang" role="group" aria-label="Language"><a data-lang href="../../fr/learning/comics/" lang="fr" hreflang="fr" aria-label="FR – Français">FR</a><a data-lang href="../../learning/comics/" lang="en" hreflang="en" aria-label="EN – English" aria-current="true">EN</a></div>
-</div>
+<body>
+<header>
+<h1 id="t"></h1>
+<p id="st"></p>
 </header>
-<main id="main">
-<div class="banner"><div class="wrap"><nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../learning/">Learning &amp; Training</a></li></ol></nav><h1>Comics</h1><p>Short illustrated stories about functional analysis.</p></div></div><div class="wrap layout"><aside><nav aria-label="Learning &amp; Training"><p class="side-title">Learning &amp; Training</p><ul><li><a href="../../learning/functional-analysis/">Deliverables Overview</a></li><li><a href="../../learning/requirements/">Functional Requirements</a></li><li><a href="../../learning/bpmn/">Process Modelling (BPMN)</a></li><li><a href="../../learning/testing-uat/">Testing &amp; UAT</a></li><li><a href="../../learning/comics/" aria-current="page">Comics</a></li></ul></nav></aside><div class="content"><ul class="tiles"><li><p class="meta">Episode 1 · Eliciting requirements</p><h3><a href="../../learning/comics/popup/">A welcome popup… but where?</a></h3><p>Why must a requirement be clarified before development?</p></li></ul></div></div>
-</main>
-<footer class="site-footer">
-<div class="wrap foot-grid"><div><h2><a href="../../about/">About &amp; Expertise</a></h2><ul><li><a href="../../about/">Professional Profile</a></li><li><a href="../../about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../about/business-analysis/">Business Analysis</a></li><li><a href="../../about/ai-software/">AI &amp; Software Engineering</a></li><li><a href="../../about/experience/">Professional Experience</a></li></ul></div><div><h2><a href="../../projects/">Projects</a></h2><ul><li><a href="../../projects/product/">Product &amp; Software</a></li><li><a href="../../projects/ai/">AI &amp; LLM Applications</a></li><li><a href="../../projects/fintech/">FinTech &amp; Digital Solutions</a></li><li><a href="../../projects/technical/">Technical Contributions</a></li></ul></div><div><h2><a href="../../research/">Research &amp; Insights</a></h2><ul><li><a href="../../research/publications/">Scientific Publications</a></li><li><a href="../../research/research-projects/">Research Projects</a></li><li><a href="../../research/events/">Events &amp; Insights</a></li><li><a href="../../research/articles/">Articles &amp; Reflections</a></li></ul></div><div><h2><a href="../../learning/">Learning &amp; Training</a></h2><ul><li><a href="../../learning/functional-analysis/">Deliverables Overview</a></li><li><a href="../../learning/requirements/">Functional Requirements</a></li><li><a href="../../learning/bpmn/">Process Modelling (BPMN)</a></li><li><a href="../../learning/testing-uat/">Testing &amp; UAT</a></li><li><a href="../../learning/comics/">Comics</a></li></ul></div></div>
-<div class="wrap foot-end"><p>© 2026 Dr. Fatou Ndiaye MBODJI · Luxembourg</p><p><a href="../../contact/">Contact</a> · <a href="https://www.linkedin.com/in/fatou-ndiaye-mbodji-131728228/" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0000-0001-8172-0752" rel="noopener">ORCID</a></p></div>
-</footer>
-<script src="../../site.js" defer></script>
+<p class="note" id="nt"></p>
+<main id="m"></main>
+<script>
+const C={
+prof:{hair:"#6b4226",top:"#1f3a6e",beard:1,gl:1},
+s1:{hair:"#8a4b2a",top:"#2e8b57"},
+s2:{hair:"#8b3a2a",top:"#f08aa8",long:1,lab:"#14213d"},
+s3:{hair:"#f2c14e",top:"#2f5fd0",gl:1}
+};
+function ch(k){const o=C[k],sk="#f1c7a0";
+return `<svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+${o.long?`<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="${o.hair}"/>`:""}
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="${o.top}"/>
+${k==="prof"?'<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"/>':""}
+<rect x="44" y="64" width="12" height="16" fill="${sk}"/>
+<circle cx="50" cy="46" r="24" fill="${sk}"/>
+${o.long?"":`<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="${o.hair}"/>`}
+${o.beard?`<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="${o.hair}"/>`:""}
+<circle cx="41" cy="46" r="3" fill="#222"/><circle cx="59" cy="46" r="3" fill="#222"/>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+${o.gl?'<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"/><circle cx="59" cy="46" r="8"/><path d="M49 46h2"/></g>':""}
+<text x="50" y="111" text-anchor="middle" font-family="system-ui,system-ui,sans-serif" font-weight="800" font-size="12" fill="${o.lab||"#fff"}">${N[k][L]}</text></svg>`}
+const N={prof:["Professeur","Teacher"],s1:["Élève 1","Student 1"],s2:["Élève 2","Student 2"],s3:["Élève 3","Student 3"]};
+const P=[
+{n:1,ch:["prof","s1","s2","s3"],say:[["prof","Bonjour, mes chers élèves ! J’ai reçu les comptes rendus de votre projet de développement logiciel et j’ai remarqué que vous avez chacun intégré le popup de bienvenue à un endroit différent du parcours utilisateur.","Hello, my dear students! I received the reports on your software development project, and I noticed that each of you placed the welcome popup at a different point in the user journey."]]},
+{n:2,ch:["prof"],say:[["prof","J’aimerais que chacun m’explique où il a intégré ce popup et pourquoi il a fait ce choix. Commençons par toi !","I’d like each of you to explain where you placed this popup and why. Let’s start with you!"]]},
+{n:3,ch:["s1"],say:[["s1","Moi, je l’ai ajouté dans le module d’inscription. Après chaque inscription, un popup souhaite la bienvenue au nouvel utilisateur.","I added it to the registration module. After each registration, a popup welcomes the new user."]],
+pop:["Inscription","Registration","Bienvenue ! Rejoignez notre communauté !","Welcome! Join our community!"],
+why:["Parce que lorsqu’un nouvel utilisateur rejoint la communauté, il est logique de lui souhaiter la bienvenue !","Because when a new user joins the community, it makes sense to welcome them!"]},
+{n:4,ch:["s2"],say:[["s2","Moi, je l’ai intégré à la fin du parcours de lecture d’un cours. Lorsque l’utilisateur clique sur « Je vous remercie », le popup apparaît.","I put it at the end of a course reading path. When the user clicks “Thank you”, the popup appears."]],
+pop:["Cours","Course","Bienvenue ! Ravi que vous ayez aimé le cours.","Welcome! Glad you enjoyed the course."],
+why:["Parce que lorsqu’un utilisateur nous remercie après un cours, on peut lui répondre de manière interactive.","Because when a user thanks us after a course, we can respond interactively."],
+},
+{n:5,ch:["s3"],say:[["s3","Pour ma part, je l’ai intégré sur la page de connexion du superutilisateur prénommé Bienvenu.","For my part, I placed it on the login page of the superuser named Welcome."]],
+pop:["Connexion","Login","Bienvenu, merci pour votre engagement bénévole !","Welcome, thank you for your volunteer commitment!"],
+why:["Parce que Bienvenu est notre superutilisateur. Il administre volontairement le site et contribue bénévolement à son fonctionnement. Je trouvais donc pertinent de lui afficher un message pour le remercier de son engagement ! Et j’ai utilisé une variable plutôt que d’inscrire son prénom en dur dans le code, afin de pouvoir afficher à l’avenir celui d’autres bénévoles !","Because Welcome is our superuser. He volunteers to administer the site and contributes to its operation. So I thought it made sense to show him a message thanking him for his commitment! And I used a variable instead of hard-coding his name, so I can display other volunteers’ names in the future!"]},
+{n:6,ch:["prof","s1","s2","s3"],say:[["prof","Je comprends vos raisonnements… Mais ce n’est pas exactement ce que je voulais !","I understand your reasoning… But that’s not exactly what I wanted!"]]},
+{n:7,ch:["prof"],plan:1,say:[["prof","Ce que je voulais, c’était un popup de bienvenue qui s’affiche lorsqu’un utilisateur passe de son compte Freemium à son compte Premium, afin de le notifier de son changement de formule !","What I wanted was a welcome popup that appears when a user moves from their Freemium account to their Premium account, to notify them of their plan change!"]]},
+{n:8,wide:1,cols:1,ch:["s1","s2","s3","prof"],say:[["s1","Ah ! Donc, il ne s’agissait pas de souhaiter la bienvenue à un nouvel utilisateur ?","Oh! So it wasn’t about welcoming a new user?"],["s2","Ni de réagir à un remerciement après la lecture d’un cours ?","Or reacting to a thank-you after reading a course?"],["s3","Ni de remercier les bénévoles qui administrent le site ?","Or thanking the volunteers who administer the site?"],["prof","Exactement ! Je voulais simplement informer l’utilisateur qu’il venait de passer à la formule Premium.","Exactly! I simply wanted to inform the user that they had just moved to the Premium plan."]]},
+{n:9,wide:1,ch:["prof","s1","s2","s3"],say:[["prof","Cependant, ne vous inquiétez pas ! Cette situation fera un excellent prétexte pour mon collègue, qui viendra vous enseigner l’ingénierie des exigences. Vous venez déjà d’apprendre l’importance du travail d’analyse fonctionnelle, mes chers élèves !","However, don’t worry! This situation will be an excellent pretext for my colleague, who will come teach you requirements engineering. You’ve already learned the importance of functional analysis work, my dear students!"]]},
+{n:10,wide:1,ch:["prof"],end:1}
+];
+const T={
+t:["Un <em>popup</em> de bienvenue… mais où ?","A welcome <em>popup</em>… but where?"],
+st:["Pourquoi faut-il clarifier un besoin avant de développer ?","Why must a requirement be clarified before development?"],
+nt:["","Note: the original comic is in French. Dialogues are shown in English below each panel."],
+trs:["Transcription complète","Full transcript"],
+ret:["À retenir :","Key takeaways:"],
+li:[["Comprendre le besoin","Préciser les utilisateurs concernés","Définir le déclencheur et le résultat attendu"],["Understand the need","Identify the users concerned","Define the trigger and the expected result"]],
+an:["C’est notamment le rôle de l’analyste fonctionnel : recueillir, clarifier et analyser les besoins, puis les formaliser pour que tous partagent la même compréhension.","This is notably the role of the functional analyst: gather, clarify and analyze needs, then formalize them so that everyone shares the same understanding."],
+cta:["Avant de développer, assurons-nous d’avoir bien compris <em>le besoin</em> !","Before developing, let’s make sure we’ve understood <em>the need</em>!"],
+intro:["Opening: ","Opening: "],pm:["Case ","Panel "],
+intro1:["Intro: Un professeur interroge ses élèves.","Intro:"]
+};
+let L=1;
+function render(){
+const t=k=>T[k][L];
+document.documentElement.lang=L?"en":"fr";
+document.getElementById("t").innerHTML=t("t");
+document.getElementById("st").textContent=t("st");
+document.getElementById("nt").textContent=t("nt");
+document.getElementById("nt").hidden=!L;
+document.title=document.getElementById("t").textContent;
+let h="",tr="";
+for(const p of P){
+h+=`<section class="panel${p.wide?" wide":""}" aria-label="${t("pm")}${p.n}"><h2>${p.n}</h2>`;
+if(p.end){
+h+=`<div class="board"><h3>${t("ret")}</h3><p>${L?"A request may seem simple, but it can hide several interpretations. You must:":"Une demande peut sembler simple, mais elle peut cacher plusieurs interprétations. Il faut :"}</p><ul>${T.li[L].map(x=>`<li>${x}</li>`).join("")}</ul><p>${t("an")}</p></div><div class="cta">${t("cta")}</div><div class="row">${ch("prof")}</div>`;
+tr+=`<li><b>${t("ret")}</b> ${T.li[L].join(" ; ")}. ${t("an")} ${t("cta").replace(/<\/?em>/g,"")}</li>`;
+}else{
+const hs=p.pop||p.plan;if(p.cols)h+='<div class="cols">';
+for(const [w,fr,en] of p.say){const x=L?en:fr;const sr=`<b class="sr">${N[w][L]} : </b>`;
+if(p.cols)h+=`<div class="col"><p class="b" style="--tx:calc(50% - 9px)">${sr}${x}</p>${ch(w)}</div>`;
+else{const i=Math.max(0,p.ch.indexOf(w)),n=p.ch.length;const tx=hs?"calc(clamp(64px,18vw,104px)/2 - 9px)":`calc(${(i+.5)/n*100}% - 9px)`;h+=`<p class="b" style="--tx:${tx}">${sr}${x}</p>`}
+tr+=`<li><b>${N[w][L]} :</b> ${x}</li>`}
+if(p.cols)h+='</div>';
+let scr="",wy="";const sc=(ti,bo)=>`<div class="scr"><div class="lbl">${L?"On the user’s screen":"À l’écran de l’utilisateur"}</div><div class="win"><i>${ti}</i><div>${bo}</div></div><div class="base"></div></div>`;
+if(p.plan){const w=L?"Welcome to Premium!":"Bienvenue au mode Premium !";scr=sc(L?"Account":"Compte",`<span class="sp fr">Freemium</span> \u279c <span class="sp pr">Premium</span><span class="wl">${w}</span>`);tr+=`<li>${L?"Screen":"\u00c9cran"} : Freemium \u2192 Premium. ${w}</li>`}
+if(p.pop){const b=L?p.pop[3]:p.pop[2];scr=sc(L?p.pop[1]:p.pop[0],b);tr+=`<li>${L?"Screen (popup)":"Écran (popup)"} « ${b} »</li>`}
+if(p.why){const x=L?p.why[1]:p.why[0];wy=`<p class="why"><b>${N[p.say[0][0]][L]}</b>${x}</p>`;tr+=`<li><b>${N[p.say[0][0]][L]} :</b> ${x}</li>`}
+if(p.nt){const x=L?p.nt[1]:p.nt[0];h+=`<p><small>${x}</small></p>`;tr+=`<li><i>${x}</i></li>`}
+if(!p.cols)h+=`<div class="row${hs?" hs":""}">${p.ch.map(ch).join("")}${scr}</div>${wy}`;else h+=wy;
+}
+h+="</section>";
+}
+document.getElementById("m").innerHTML=h;
+}
+render();
+</script>
 </body>
 </html>
