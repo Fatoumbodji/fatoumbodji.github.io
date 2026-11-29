@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C4CLFYTCT5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C4CLFYTCT5');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un popup de bienvenue… mais où ? | Dr. Fatou Ndiaye MBODJI</title>
+<meta name="description" content="Pourquoi faut-il clarifier un besoin avant de développer ?">
+<link rel="canonical" href="https://fatoumbodji.github.io/fr/learning/comics/popup/">
+<link rel="alternate" hreflang="en" href="https://fatoumbodji.github.io/learning/comics/popup/">
+<link rel="alternate" hreflang="fr" href="https://fatoumbodji.github.io/fr/learning/comics/popup/">
+<link rel="alternate" hreflang="x-default" href="https://fatoumbodji.github.io/learning/comics/popup/">
+<meta name="theme-color" content="#123B2C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un popup de bienvenue… mais où ? | Dr. Fatou Ndiaye MBODJI">
+<meta property="og:description" content="Pourquoi faut-il clarifier un besoin avant de développer ?">
+<meta property="og:url" content="https://fatoumbodji.github.io/fr/learning/comics/popup/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://fatoumbodji.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://fatoumbodji.github.io/#person", "name": "Dr. Fatou Ndiaye MBODJI", "jobTitle": "Product & Digital Delivery Specialist", "url": "https://fatoumbodji.github.io/", "image": "https://fatoumbodji.github.io/assets/fatou-ndiaye-mbodji.jpg", "sameAs": ["https://www.linkedin.com/in/fatou-ndiaye-mbodji-131728228/", "https://orcid.org/0000-0001-8172-0752", "https://scholar.google.com/citations?user=H7CPdfoAAAAJ", "https://orbilu.uni.lu/profile?uid=50036437"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500;600&amp;family=Baloo+2:wght@600;800&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="../../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../../styles.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="../../../../fr/">Dr. F. N. MBODJI</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Navigation principale"><ul class="main-menu"><li><a class="top-link" href="../../../../fr/">Accueil</a></li><li class="has-sub"><a class="top-link" href="../../../../fr/about/">Profil &amp; Expertise</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub0" aria-label="Sous-menu Profil &amp; Expertise"></button><ul class="sub" id="sub0"><li><a href="../../../../fr/about/">Profil professionnel</a></li><li><a href="../../../../fr/about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../../../fr/about/business-analysis/">Business Analysis</a></li><li><a href="../../../../fr/about/ai-software/">IA &amp; génie logiciel</a></li><li><a href="../../../../fr/about/experience/">Parcours professionnel</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../../../fr/projects/">Projets</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub1" aria-label="Sous-menu Projets"></button><ul class="sub" id="sub1"><li><a href="../../../../fr/projects/product/">Produits &amp; logiciels</a></li><li><a href="../../../../fr/projects/ai/">Applications IA &amp; LLM</a></li><li><a href="../../../../fr/projects/fintech/">FinTech &amp; solutions numériques</a></li><li><a href="../../../../fr/projects/technical/">Contributions techniques</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../../../fr/research/">Recherche &amp; Réflexions</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub2" aria-label="Sous-menu Recherche &amp; Réflexions"></button><ul class="sub" id="sub2"><li><a href="../../../../fr/research/publications/">Publications scientifiques</a></li><li><a href="../../../../fr/research/research-projects/">Projets de recherche</a></li><li><a href="../../../../fr/research/events/">Événements</a></li><li><a href="../../../../fr/research/articles/">Articles &amp; réflexions</a></li></ul></li><li class="has-sub active"><a class="top-link" href="../../../../fr/learning/">Formation</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub3" aria-label="Sous-menu Formation"></button><ul class="sub" id="sub3"><li><a href="../../../../fr/learning/functional-analysis/">Panorama des livrables</a></li><li><a href="../../../../fr/learning/requirements/">Exigences fonctionnelles</a></li><li><a href="../../../../fr/learning/bpmn/">Modélisation BPMN</a></li><li><a href="../../../../fr/learning/testing-uat/">Tests &amp; recette</a></li><li><a href="../../../../fr/learning/comics/">BD pédagogiques</a></li></ul></li><li><a class="top-link" href="../../../../fr/contact/">Contact</a></li></ul></nav>
+<div class="lang" role="group" aria-label="Langue"><a data-lang href="../../../../fr/learning/comics/popup/" lang="fr" hreflang="fr" aria-label="FR – Français" aria-current="true">FR</a><a data-lang href="../../../../learning/comics/popup/" lang="en" hreflang="en" aria-label="EN – English">EN</a></div>
+</div>
+</header>
+<main id="main">
+<div class="banner"><div class="wrap"><nav aria-label="Fil d’Ariane"><ol class="crumbs"><li><a href="../../../../fr/">Accueil</a></li><li><a href="../../../../fr/learning/">Formation</a></li><li><a href="../../../../fr/learning/comics/">BD pédagogiques</a></li></ol></nav><h1>Un popup de bienvenue… mais où ?</h1><p>Épisode 1 · Pourquoi faut-il clarifier un besoin avant de développer ?</p></div></div><div class="comic-page"><div class="comic"><section class="panel" aria-label="Case 1"><h2>1</h2><p class="b" style="--tx:calc(12.5% - 9px)"><b class="sr">Professeur : </b>Bonjour, mes chers élèves ! J’ai reçu les comptes rendus de votre projet de développement logiciel et j’ai remarqué que vous avez chacun intégré le popup de bienvenue à un endroit différent du parcours utilisateur.</p><div class="row"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2e8b57"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#8a4b2a"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 1</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="#8b3a2a"></path>
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#f08aa8"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#14213d">Élève 2</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2f5fd0"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#f2c14e"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 3</text></svg></div></section><section class="panel" aria-label="Case 2"><h2>2</h2><p class="b" style="--tx:calc(50% - 9px)"><b class="sr">Professeur : </b>J’aimerais que chacun m’explique où il a intégré ce popup et pourquoi il a fait ce choix. Commençons par toi !</p><div class="row"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg></div></section><section class="panel" aria-label="Case 3"><h2>3</h2><p class="b" style="--tx:calc(clamp(64px,18vw,104px)/2 - 9px)"><b class="sr">Élève 1 : </b>Moi, je l’ai ajouté dans le module d’inscription. Après chaque inscription, un popup souhaite la bienvenue au nouvel utilisateur.</p><div class="row hs"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2e8b57"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#8a4b2a"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 1</text></svg><div class="scr"><div class="lbl">À l’écran de l’utilisateur</div><div class="win"><i>Inscription</i><div>Bienvenue ! Rejoignez notre communauté !</div></div><div class="base"></div></div></div><p class="why"><b>Élève 1</b>Parce que lorsqu’un nouvel utilisateur rejoint la communauté, il est logique de lui souhaiter la bienvenue !</p></section><section class="panel" aria-label="Case 4"><h2>4</h2><p class="b" style="--tx:calc(clamp(64px,18vw,104px)/2 - 9px)"><b class="sr">Élève 2 : </b>Moi, je l’ai intégré à la fin du parcours de lecture d’un cours. Lorsque l’utilisateur clique sur « Je vous remercie », le popup apparaît.</p><div class="row hs"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="#8b3a2a"></path>
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#f08aa8"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#14213d">Élève 2</text></svg><div class="scr"><div class="lbl">À l’écran de l’utilisateur</div><div class="win"><i>Cours</i><div>Bienvenue ! Ravi que vous ayez aimé le cours.</div></div><div class="base"></div></div></div><p class="why"><b>Élève 2</b>Parce que lorsqu’un utilisateur nous remercie après un cours, on peut lui répondre de manière interactive.</p></section><section class="panel" aria-label="Case 5"><h2>5</h2><p class="b" style="--tx:calc(clamp(64px,18vw,104px)/2 - 9px)"><b class="sr">Élève 3 : </b>Pour ma part, je l’ai intégré sur la page de connexion du superutilisateur prénommé Bienvenu.</p><div class="row hs"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2f5fd0"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#f2c14e"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 3</text></svg><div class="scr"><div class="lbl">À l’écran de l’utilisateur</div><div class="win"><i>Connexion</i><div>Bienvenu, merci pour votre engagement bénévole !</div></div><div class="base"></div></div></div><p class="why"><b>Élève 3</b>Parce que Bienvenu est notre superutilisateur. Il administre volontairement le site et contribue bénévolement à son fonctionnement. Je trouvais donc pertinent de lui afficher un message pour le remercier de son engagement ! Et j’ai utilisé une variable plutôt que d’inscrire son prénom en dur dans le code, afin de pouvoir afficher à l’avenir celui d’autres bénévoles !</p></section><section class="panel" aria-label="Case 6"><h2>6</h2><p class="b" style="--tx:calc(12.5% - 9px)"><b class="sr">Professeur : </b>Je comprends vos raisonnements… Mais ce n’est pas exactement ce que je voulais !</p><div class="row"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2e8b57"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#8a4b2a"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 1</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="#8b3a2a"></path>
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#f08aa8"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#14213d">Élève 2</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2f5fd0"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#f2c14e"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 3</text></svg></div></section><section class="panel" aria-label="Case 7"><h2>7</h2><p class="b" style="--tx:calc(clamp(64px,18vw,104px)/2 - 9px)"><b class="sr">Professeur : </b>Ce que je voulais, c’était un popup de bienvenue qui s’affiche lorsqu’un utilisateur passe de son compte Freemium à son compte Premium, afin de le notifier de son changement de formule !</p><div class="row hs"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg><div class="scr"><div class="lbl">À l’écran de l’utilisateur</div><div class="win"><i>Compte</i><div><span class="sp fr">Freemium</span> ➜ <span class="sp pr">Premium</span><span class="wl">Bienvenue au mode Premium !</span></div></div><div class="base"></div></div></div></section><section class="panel wide" aria-label="Case 8"><h2>8</h2><div class="cols"><div class="col"><p class="b" style="--tx:calc(50% - 9px)"><b class="sr">Élève 1 : </b>Ah ! Donc, il ne s’agissait pas de souhaiter la bienvenue à un nouvel utilisateur ?</p><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2e8b57"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#8a4b2a"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 1</text></svg></div><div class="col"><p class="b" style="--tx:calc(50% - 9px)"><b class="sr">Élève 2 : </b>Ni de réagir à un remerciement après la lecture d’un cours ?</p><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="#8b3a2a"></path>
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#f08aa8"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#14213d">Élève 2</text></svg></div><div class="col"><p class="b" style="--tx:calc(50% - 9px)"><b class="sr">Élève 3 : </b>Ni de remercier les bénévoles qui administrent le site ?</p><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2f5fd0"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#f2c14e"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 3</text></svg></div><div class="col"><p class="b" style="--tx:calc(50% - 9px)"><b class="sr">Professeur : </b>Exactement ! Je voulais simplement informer l’utilisateur qu’il venait de passer à la formule Premium.</p><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg></div></div></section><section class="panel wide" aria-label="Case 9"><h2>9</h2><p class="b" style="--tx:calc(12.5% - 9px)"><b class="sr">Professeur : </b>Cependant, ne vous inquiétez pas ! Cette situation fera un excellent prétexte pour mon collègue, qui viendra vous enseigner l’ingénierie des exigences. Vous venez déjà d’apprendre l’importance du travail d’analyse fonctionnelle, mes chers élèves !</p><div class="row"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2e8b57"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#8a4b2a"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 1</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+<path d="M22 50Q18 20 50 18Q82 20 78 50L80 90H20Z" fill="#8b3a2a"></path>
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#f08aa8"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#14213d">Élève 2</text></svg><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#2f5fd0"></path>
+
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#f2c14e"></path>
+
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Élève 3</text></svg></div></section><section class="panel wide" aria-label="Case 10"><h2>10</h2><div class="board"><h3>À retenir :</h3><p>Une demande peut sembler simple, mais elle peut cacher plusieurs interprétations. Il faut :</p><ul><li>Comprendre le besoin</li><li>Préciser les utilisateurs concernés</li><li>Définir le déclencheur et le résultat attendu</li></ul><p>C’est notamment le rôle de l’analyste fonctionnel : recueillir, clarifier et analyser les besoins, puis les formaliser pour que tous partagent la même compréhension.</p></div><div class="cta">Avant de développer, assurons-nous d’avoir bien compris <em>le besoin</em> !</div><div class="row"><svg class="ch" viewBox="0 0 100 120" aria-hidden="true">
+
+<path d="M8 120Q12 80 50 76Q88 80 92 120Z" fill="#1f3a6e"></path>
+<path d="M40 78L50 102L60 78Z" fill="#dbe8f7"></path>
+<rect x="44" y="64" width="12" height="16" fill="#f1c7a0"></rect>
+<circle cx="50" cy="46" r="24" fill="#f1c7a0"></circle>
+<path d="M26 44Q24 20 50 20Q76 20 74 44Q66 30 50 32Q34 30 26 44Z" fill="#6b4226"></path>
+<path d="M28 52Q30 74 50 74Q70 74 72 52Q64 62 50 62Q36 62 28 52Z" fill="#6b4226"></path>
+<circle cx="41" cy="46" r="3" fill="#222"></circle><circle cx="59" cy="46" r="3" fill="#222"></circle>
+<path d="M42 57Q50 64 58 57" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+<g fill="none" stroke="#222" stroke-width="2"><circle cx="41" cy="46" r="8"></circle><circle cx="59" cy="46" r="8"></circle><path d="M49 46h2"></path></g>
+<text x="50" y="111" text-anchor="middle" font-family="Nunito,system-ui,sans-serif" font-weight="800" font-size="12" fill="#fff">Professeur</text></svg></div></section></div><p class="comic-nav"><a href="../../../../fr/learning/comics/">← Toutes les BD</a><a href="../../../../fr/learning/requirements/">Formation liée : exigences fonctionnelles</a></p></div>
+</main>
+<footer class="site-footer">
+<div class="wrap foot-grid"><div><h2><a href="../../../../fr/about/">Profil &amp; Expertise</a></h2><ul><li><a href="../../../../fr/about/">Profil professionnel</a></li><li><a href="../../../../fr/about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../../../fr/about/business-analysis/">Business Analysis</a></li><li><a href="../../../../fr/about/ai-software/">IA &amp; génie logiciel</a></li><li><a href="../../../../fr/about/experience/">Parcours professionnel</a></li></ul></div><div><h2><a href="../../../../fr/projects/">Projets</a></h2><ul><li><a href="../../../../fr/projects/product/">Produits &amp; logiciels</a></li><li><a href="../../../../fr/projects/ai/">Applications IA &amp; LLM</a></li><li><a href="../../../../fr/projects/fintech/">FinTech &amp; solutions numériques</a></li><li><a href="../../../../fr/projects/technical/">Contributions techniques</a></li></ul></div><div><h2><a href="../../../../fr/research/">Recherche &amp; Réflexions</a></h2><ul><li><a href="../../../../fr/research/publications/">Publications scientifiques</a></li><li><a href="../../../../fr/research/research-projects/">Projets de recherche</a></li><li><a href="../../../../fr/research/events/">Événements</a></li><li><a href="../../../../fr/research/articles/">Articles &amp; réflexions</a></li></ul></div><div><h2><a href="../../../../fr/learning/">Formation</a></h2><ul><li><a href="../../../../fr/learning/functional-analysis/">Panorama des livrables</a></li><li><a href="../../../../fr/learning/requirements/">Exigences fonctionnelles</a></li><li><a href="../../../../fr/learning/bpmn/">Modélisation BPMN</a></li><li><a href="../../../../fr/learning/testing-uat/">Tests &amp; recette</a></li><li><a href="../../../../fr/learning/comics/">BD pédagogiques</a></li></ul></div></div>
+<div class="wrap foot-end"><p>© 2026 Dr. Fatou Ndiaye MBODJI · Luxembourg</p><p><a href="../../../../fr/contact/">Contact</a> · <a href="https://www.linkedin.com/in/fatou-ndiaye-mbodji-131728228/" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0000-0001-8172-0752" rel="noopener">ORCID</a></p></div>
+</footer>
+<script src="../../../../site.js" defer></script>
+</body>
+</html>
