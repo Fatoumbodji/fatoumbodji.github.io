@@ -1,77 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A Welcome Popup… But Where?</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C4CLFYTCT5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C4CLFYTCT5');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Welcome Popup… But Where? | Dr. Fatou Ndiaye MBODJI</title>
+<meta name="description" content="Why must a requirement be clarified before development? An educational comic on requirements elicitation.">
 <link rel="canonical" href="https://fatoumbodji.github.io/learning/comics/popup/">
 <link rel="alternate" hreflang="en" href="https://fatoumbodji.github.io/learning/comics/popup/">
 <link rel="alternate" hreflang="fr" href="https://fatoumbodji.github.io/fr/learning/comics/popup/">
+<link rel="alternate" hreflang="x-default" href="https://fatoumbodji.github.io/learning/comics/popup/">
+<meta name="theme-color" content="#123B2C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A Welcome Popup… But Where? | Dr. Fatou Ndiaye MBODJI">
+<meta property="og:description" content="Why must a requirement be clarified before development? An educational comic on requirements elicitation.">
+<meta property="og:url" content="https://fatoumbodji.github.io/learning/comics/popup/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://fatoumbodji.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500;600&amp;family=Baloo+2:wght@600;800&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../styles.css">
 <style>
-:root{--bg:#eaf1fb;--panel:#fff;--ink:#14213d;--navy:#0f2a5c;--yel:#ffd84a;--yelbg:#fff3b8;--line:#0f2a5c;--bub:#fff;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1428;--panel:#13213f;--ink:#eef3ff;--bub:#1c2d52;--yelbg:#4a3f10;--line:#7fa2e8}}
-:root[data-theme="dark"]{--bg:#0b1428;--panel:#13213f;--ink:#eef3ff;--bub:#1c2d52;--yelbg:#4a3f10;--line:#7fa2e8}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.5 system-ui,system-ui,sans-serif}
-header{background:var(--navy);color:#fff;padding:1.2rem 1rem;text-align:center}
-h1{font:800 clamp(1.6rem,6vw,2.6rem)/1.1 system-ui,system-ui,sans-serif;margin:0}
-h1 em{color:var(--yel);font-style:normal}
-header p{margin:.3rem 0 0;opacity:.9}
-.bar{display:flex;gap:.5rem;justify-content:center;align-items:center;flex-wrap:wrap;padding:.8rem 1rem}
-.bar button{font:700 1rem system-ui,sans-serif;min-height:44px;min-width:64px;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;cursor:pointer}
-.bar button[aria-pressed="true"]{background:var(--yel);color:#14213d}
-button:focus-visible,summary:focus-visible{outline:3px solid #e0501f;outline-offset:2px}
-.note{max-width:60ch;margin:0 auto;padding:0 1rem;text-align:center;font-size:.95rem}
-main{max-width:1100px;margin:0 auto;padding:1rem;display:grid;gap:1rem;grid-template-columns:1fr}
-@media(min-width:800px){main{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
-.panel{background:var(--panel);border:3px solid var(--line);border-radius:10px;padding:.9rem;position:relative}
-.panel>h2{position:absolute;top:-.8rem;left:-.5rem;margin:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:#fff;border:2px solid #fff;display:grid;place-items:center;font:800 1.1rem system-ui,sans-serif}
-.b{background:var(--bub);border:2px solid var(--line);border-radius:18px;padding:.6rem .9rem;margin:.5rem 0 .9rem;position:relative}
-.b:after{content:"";position:absolute;bottom:-11px;left:var(--tx,2.5rem);border:9px solid transparent;border-top-color:var(--line);border-bottom:0}
-.b b{display:block;font-size:.8rem;color:var(--navy);opacity:.85}
-:root[data-theme="dark"] .b b,@media (prefers-color-scheme:dark){.b b{color:var(--yel)}}
-.why b{display:block;font-size:.8rem}
-.why{margin-top:.8rem!important;background:var(--yelbg);border:2px solid var(--line);border-radius:14px;padding:.6rem .9rem;margin:.5rem 0}
-.scr{flex:1 1 11rem;max-width:15rem;margin:0 .5rem .6rem}
-.scr .lbl{font-size:.75rem;font-weight:700;text-align:center;margin-bottom:.25rem}
-.scr .win{background:#10182b;border:3px solid #10182b;border-radius:8px 8px 0 0}
-.scr .win i{display:block;color:#9fb3d9;font:700 .7rem system-ui,sans-serif;padding:.1rem .4rem;font-style:normal}
-.scr .win div{background:#fff;color:#14213d;padding:.6rem;text-align:center;font-weight:700;border-radius:4px;border:2px solid #2e8b57}
-.scr .base{height:9px;background:#9aa7c0;border-radius:0 0 12px 12px;margin:0 -8px}
-.sp{display:inline-block;padding:.2rem .6rem;border-radius:6px;margin:.1rem}
-.row{display:flex;justify-content:space-around;align-items:flex-end;gap:.3rem;border-bottom:4px solid var(--line);margin-top:.4rem}
-.ch{width:clamp(64px,18vw,104px);height:auto}
-.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;border-bottom:4px solid var(--line);margin-top:.4rem}
-@media(min-width:700px){.cols{grid-template-columns:repeat(4,1fr)}}
-.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
-.col .b{width:100%}
-.row.hs{justify-content:flex-start;gap:1rem}
-.wl{display:block;margin-top:.4rem}
-.plan{display:flex;align-items:center;gap:.6rem;font-weight:800;margin:.4rem 0}
-.plan span{padding:.3rem .8rem;border-radius:8px}
-.fr{background:#7e93b8;color:#fff}.pr{background:#f5a623;color:#14213d}
-.board{background:#1d4a3a;color:#fff;border-radius:10px;padding:.8rem 1rem}
-.board h3{color:var(--yel);font:800 1.4rem system-ui,sans-serif;margin:0}
-.board ul{list-style:none;padding:0;margin:.4rem 0}.board li:before{content:"✔ ";color:var(--yel)}
-.cta{background:var(--navy);color:#fff;border-radius:10px;padding:.8rem 1rem;font:800 1.2rem/1.3 system-ui,sans-serif;margin-top:.7rem;text-align:center}
-.cta em{color:var(--yel);font-style:normal}
-details{max-width:900px;margin:1rem auto 2rem;padding:0 1rem}
-summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
-details ol{padding-left:1.2rem}
-.sr{position:absolute;left:-9999px}
-.bdnav{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center;padding:.4rem 1rem;background:#0f2a5c}.bdnav a{color:#fff;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 .8rem}.bdnav a[aria-current]{text-decoration:underline}.bdnav a:focus-visible{outline:3px solid #ffd479;outline-offset:2px}
+.bd{--yel:#ffd84a;--navy:#0f2a5c;--ink:#14213d;--line:#0f2a5c;--yelbg:#fff3b8;color:var(--ink);font-size:1rem;line-height:1.45}
+.bd *{box-sizing:border-box}
+.bd .bdnote{text-align:center;font-size:.95rem;margin:0 0 1rem}
+.bd .grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+@media(min-width:800px){.bd .grid{grid-template-columns:1fr 1fr}.bd .wide{grid-column:1/-1}}
+.bd .panel{background:#fff;border:3px solid var(--line);border-radius:10px;padding:.9rem;position:relative}
+.bd .panel>h2{position:absolute;top:-.8rem;left:-.5rem;margin:0;padding:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:#fff;border:2px solid #fff;display:grid;place-items:center;font-family:inherit;font-size:1.1rem;font-weight:700;line-height:1}
+.bd .b{background:#fff;border:2px solid var(--line);border-radius:18px;padding:.6rem .9rem;margin:.5rem 0 .9rem;position:relative}
+.bd .b:after{content:"";position:absolute;bottom:-11px;left:var(--tx,2.5rem);border:9px solid transparent;border-top-color:var(--line);border-bottom:0}
+.bd .why{background:var(--yelbg);border:2px solid var(--line);border-radius:14px;padding:.6rem .9rem;margin:.8rem 0 .5rem}
+.bd .why b{display:block;font-size:.8rem}
+.bd .row{display:flex;justify-content:space-around;align-items:flex-end;gap:.3rem;border-bottom:4px solid var(--line);margin-top:.4rem}
+.bd .row.hs{justify-content:flex-start;gap:1rem}
+.bd .ch{width:clamp(64px,18vw,104px);height:auto}
+.bd .cols{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;border-bottom:4px solid var(--line);margin-top:.4rem}
+@media(min-width:700px){.bd .cols{grid-template-columns:repeat(4,1fr)}}
+.bd .col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bd .col .b{width:100%}
+.bd .scr{flex:1 1 11rem;max-width:15rem;margin:0 .5rem .6rem}
+.bd .scr .lbl{font-size:.75rem;font-weight:700;text-align:center;margin-bottom:.25rem}
+.bd .scr .win{background:#10182b;border:3px solid #10182b;border-radius:8px 8px 0 0}
+.bd .scr .win i{display:block;color:#9fb3d9;font-size:.7rem;font-weight:700;padding:.1rem .4rem;font-style:normal}
+.bd .scr .win div{background:#fff;color:#14213d;padding:.6rem;text-align:center;font-weight:700;border-radius:4px;border:2px solid #2e8b57}
+.bd .scr .base{height:9px;background:#9aa7c0;border-radius:0 0 12px 12px;margin:0 -8px}
+.bd .sp{display:inline-block;padding:.2rem .6rem;border-radius:6px;margin:.1rem}
+.bd .fr{background:#7e93b8;color:#fff}.bd .pr{background:#f5a623;color:#14213d}
+.bd .wl{display:block;margin-top:.4rem}
+.bd .board{background:#1d4a3a;color:#fff;border-radius:10px;padding:.8rem 1rem}
+.bd .board h3{color:var(--yel);margin:0;font-size:1.3rem}
+.bd .board ul{list-style:none;padding:0;margin:.4rem 0}.bd .board li:before{content:"✔ ";color:var(--yel)}
+.bd .cta{background:var(--navy);color:#fff;border-radius:10px;padding:.8rem 1rem;font-size:1.2rem;font-weight:700;line-height:1.3;margin-top:.7rem;text-align:center}
+.bd .cta em{color:var(--yel);font-style:normal}
+.bd .sr{position:absolute;left:-9999px}
 </style>
 </head>
-<body>
-<nav class="bdnav" aria-label="Language and navigation"><a href="../">Back to comics</a></nav>
-<header>
-<h1 id="t"></h1>
-<p id="st"></p>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="../../../">Dr. F. N. MBODJI</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main navigation"><ul class="main-menu"><li><a class="top-link" href="../../../">Home</a></li><li class="has-sub"><a class="top-link" href="../../../about/">About &amp; Expertise</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub0" aria-label="Submenu About &amp; Expertise"></button><ul class="sub" id="sub0"><li><a href="../../../about/">Professional Profile</a></li><li><a href="../../../about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../../about/business-analysis/">Business Analysis</a></li><li><a href="../../../about/ai-software/">AI &amp; Software Engineering</a></li><li><a href="../../../about/experience/">Professional Experience</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../../projects/">Projects</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub1" aria-label="Submenu Projects"></button><ul class="sub" id="sub1"><li><a href="../../../projects/product/">Product &amp; Software</a></li><li><a href="../../../projects/ai/">AI &amp; LLM Applications</a></li><li><a href="../../../projects/fintech/">FinTech &amp; Digital Solutions</a></li><li><a href="../../../projects/technical/">Technical Contributions</a></li></ul></li><li class="has-sub"><a class="top-link" href="../../../research/">Research &amp; Insights</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub2" aria-label="Submenu Research &amp; Insights"></button><ul class="sub" id="sub2"><li><a href="../../../research/publications/">Scientific Publications</a></li><li><a href="../../../research/research-projects/">Research Projects</a></li><li><a href="../../../research/events/">Events &amp; Insights</a></li><li><a href="../../../research/articles/">Articles &amp; Reflections</a></li></ul></li><li class="has-sub active"><a class="top-link" href="../../../learning/">Learning &amp; Training</a><button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub3" aria-label="Submenu Learning &amp; Training"></button><ul class="sub" id="sub3"><li><a href="../../../learning/functional-analysis/">Deliverables Overview</a></li><li><a href="../../../learning/requirements/">Functional Requirements</a></li><li><a href="../../../learning/bpmn/">Process Modelling (BPMN)</a></li><li><a href="../../../learning/testing-uat/">Testing &amp; UAT</a></li><li><a href="../../../learning/comics/">Comics</a></li></ul></li><li><a class="top-link" href="../../../contact/">Contact</a></li></ul></nav>
+<div class="lang" role="group" aria-label="Language"><a data-lang href="../../../fr/learning/comics/popup/" lang="fr" hreflang="fr" aria-label="FR – Français">FR</a><a data-lang href="./" lang="en" hreflang="en" aria-label="EN – English" aria-current="true">EN</a></div>
+</div>
 </header>
-<p class="note" id="nt"></p>
-<main id="m"></main>
+<main id="main">
+<div class="banner"><div class="wrap"><nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../../">Home</a></li><li><a href="../../../learning/">Learning &amp; Training</a></li><li><a href="../">Comics</a></li></ol></nav><h1 id="t"></h1><p id="st"></p></div></div>
+<div class="wrap section"><div class="bd"><p id="nt" class="bdnote"></p><div class="grid" id="m"></div></div></div>
+</main>
+<footer class="site-footer">
+<div class="wrap foot-grid"><div><h2><a href="../../../about/">About &amp; Expertise</a></h2><ul><li><a href="../../../about/">Professional Profile</a></li><li><a href="../../../about/delivery/">Product &amp; Digital Delivery</a></li><li><a href="../../../about/business-analysis/">Business Analysis</a></li><li><a href="../../../about/ai-software/">AI &amp; Software Engineering</a></li><li><a href="../../../about/experience/">Professional Experience</a></li></ul></div><div><h2><a href="../../../projects/">Projects</a></h2><ul><li><a href="../../../projects/product/">Product &amp; Software</a></li><li><a href="../../../projects/ai/">AI &amp; LLM Applications</a></li><li><a href="../../../projects/fintech/">FinTech &amp; Digital Solutions</a></li><li><a href="../../../projects/technical/">Technical Contributions</a></li></ul></div><div><h2><a href="../../../research/">Research &amp; Insights</a></h2><ul><li><a href="../../../research/publications/">Scientific Publications</a></li><li><a href="../../../research/research-projects/">Research Projects</a></li><li><a href="../../../research/events/">Events &amp; Insights</a></li><li><a href="../../../research/articles/">Articles &amp; Reflections</a></li></ul></div><div><h2><a href="../../../learning/">Learning &amp; Training</a></h2><ul><li><a href="../../../learning/functional-analysis/">Deliverables Overview</a></li><li><a href="../../../learning/requirements/">Functional Requirements</a></li><li><a href="../../../learning/bpmn/">Process Modelling (BPMN)</a></li><li><a href="../../../learning/testing-uat/">Testing &amp; UAT</a></li><li><a href="../../../learning/comics/">Comics</a></li></ul></div></div>
+<div class="wrap foot-end"><p>© 2026 Dr. Fatou Ndiaye MBODJI · Luxembourg</p><p><a href="../../../contact/">Contact</a> · <a href="https://www.linkedin.com/in/fatou-ndiaye-mbodji-131728228/" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0000-0001-8172-0752" rel="noopener">ORCID</a></p></div>
+</footer>
+<script src="../../../site.js" defer></script>
 <script>
 const C={
 prof:{hair:"#6b4226",top:"#1f3a6e",beard:1,gl:1},
