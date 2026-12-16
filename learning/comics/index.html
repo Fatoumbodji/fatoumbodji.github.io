@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A Welcome Popup… But Where?</title>
+
+<link rel="canonical" href="https://fatoumbodji.github.io/learning/comics/popup/">
+<link rel="alternate" hreflang="en" href="https://fatoumbodji.github.io/learning/comics/popup/">
+<link rel="alternate" hreflang="fr" href="https://fatoumbodji.github.io/fr/learning/comics/popup/">
+<link rel="alternate" hreflang="x-default" href="https://fatoumbodji.github.io/learning/comics/popup/">
 <style>
 :root{--bg:#eaf1fb;--panel:#fff;--ink:#14213d;--navy:#0f2a5c;--yel:#ffd84a;--yelbg:#fff3b8;--line:#0f2a5c;--bub:#fff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -58,6 +63,14 @@ details{max-width:900px;margin:1rem auto 2rem;padding:0 1rem}
 summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 details ol{padding-left:1.2rem}
 .sr{position:absolute;left:-9999px}
+
+.lang-nav{display:flex;justify-content:center;align-items:center;gap:.65rem;flex-wrap:wrap;
+  padding:.8rem 1rem .2rem}
+.lang-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:.45rem 1rem;border:2px solid var(--line);border-radius:999px;
+  background:var(--panel);color:var(--ink);font-weight:700;text-decoration:none}
+.lang-nav a[aria-current="page"]{background:var(--yel);color:#14213d}
+.lang-nav .back{border-color:transparent;background:transparent;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -65,6 +78,11 @@ details ol{padding-left:1.2rem}
 <h1 id="t"></h1>
 <p id="st"></p>
 </header>
+<nav class="lang-nav" aria-label="Language and navigation">
+  <a href="/fr/learning/comics/popup/" lang="fr" hreflang="fr">FR</a>
+  <a href="/learning/comics/popup/" lang="en" hreflang="en" aria-current="page">EN</a>
+  <a class="back" href="/learning/comics/">Back to Comics</a>
+</nav>
 <p class="note" id="nt"></p>
 <main id="m"></main>
 <script>
