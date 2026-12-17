@@ -1,0 +1,234 @@
+{
+ "en": {
+  "home": "Home",
+  "nav_label": "Main navigation",
+  "sub_label": "Submenu ",
+  "lang_label": "Language",
+  "items": [
+   {
+    "label": "About &amp; Expertise",
+    "path": "about/",
+    "children": [
+     {
+      "label": "Professional Profile",
+      "path": "about/"
+     },
+     {
+      "label": "Product &amp; Digital Delivery",
+      "path": "about/delivery/"
+     },
+     {
+      "label": "Business Analysis",
+      "path": "about/business-analysis/"
+     },
+     {
+      "label": "AI &amp; Software Engineering",
+      "path": "about/ai-software/"
+     },
+     {
+      "label": "Professional Experience",
+      "path": "about/experience/"
+     },
+     {
+      "label": "About This Website",
+      "path": "about/this-site/"
+     }
+    ]
+   },
+   {
+    "label": "Projects",
+    "path": "projects/",
+    "children": [
+     {
+      "label": "Product &amp; Software",
+      "path": "projects/product/"
+     },
+     {
+      "label": "AI &amp; LLM Applications",
+      "path": "projects/ai/"
+     },
+     {
+      "label": "FinTech &amp; Digital Solutions",
+      "path": "projects/fintech/"
+     },
+     {
+      "label": "Technical Contributions",
+      "path": "projects/technical/"
+     }
+    ]
+   },
+   {
+    "label": "Research &amp; Insights",
+    "path": "research/",
+    "children": [
+     {
+      "label": "Scientific Publications",
+      "path": "research/publications/"
+     },
+     {
+      "label": "Research Projects",
+      "path": "research/research-projects/"
+     },
+     {
+      "label": "Events &amp; Insights",
+      "path": "research/events/"
+     },
+     {
+      "label": "Articles &amp; Reflections",
+      "path": "research/articles/"
+     }
+    ]
+   },
+   {
+    "label": "Resources",
+    "path": "learning/",
+    "children": [
+     {
+      "label": "Requirements Toolkit (Beta)",
+      "path": "learning/toolbox/mission-checklist/"
+     },
+     {
+      "label": "Deliverables Overview",
+      "path": "learning/functional-analysis/"
+     },
+     {
+      "label": "Functional Requirements",
+      "path": "learning/requirements/"
+     },
+     {
+      "label": "Process Modelling (BPMN)",
+      "path": "learning/bpmn/"
+     },
+     {
+      "label": "Testing &amp; UAT",
+      "path": "learning/testing-uat/"
+     },
+     {
+      "label": "Comics",
+      "path": "learning/comics/"
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "label": "Contact",
+   "path": "contact/"
+  }
+ },
+ "fr": {
+  "home": "Accueil",
+  "nav_label": "Navigation principale",
+  "sub_label": "Sous-menu ",
+  "lang_label": "Langue",
+  "items": [
+   {
+    "label": "Profil &amp; Expertise",
+    "path": "about/",
+    "children": [
+     {
+      "label": "Profil professionnel",
+      "path": "about/"
+     },
+     {
+      "label": "Product &amp; Digital Delivery",
+      "path": "about/delivery/"
+     },
+     {
+      "label": "Business Analysis",
+      "path": "about/business-analysis/"
+     },
+     {
+      "label": "IA &amp; génie logiciel",
+      "path": "about/ai-software/"
+     },
+     {
+      "label": "Parcours professionnel",
+      "path": "about/experience/"
+     },
+     {
+      "label": "À propos de ce site",
+      "path": "about/this-site/"
+     }
+    ]
+   },
+   {
+    "label": "Projets",
+    "path": "projects/",
+    "children": [
+     {
+      "label": "Produits &amp; logiciels",
+      "path": "projects/product/"
+     },
+     {
+      "label": "Applications IA &amp; LLM",
+      "path": "projects/ai/"
+     },
+     {
+      "label": "FinTech &amp; solutions numériques",
+      "path": "projects/fintech/"
+     },
+     {
+      "label": "Contributions techniques",
+      "path": "projects/technical/"
+     }
+    ]
+   },
+   {
+    "label": "Recherche &amp; Réflexions",
+    "path": "research/",
+    "children": [
+     {
+      "label": "Publications scientifiques",
+      "path": "research/publications/"
+     },
+     {
+      "label": "Projets de recherche",
+      "path": "research/research-projects/"
+     },
+     {
+      "label": "Événements",
+      "path": "research/events/"
+     },
+     {
+      "label": "Articles &amp; réflexions",
+      "path": "research/articles/"
+     }
+    ]
+   },
+   {
+    "label": "Ressources",
+    "path": "learning/",
+    "children": [
+     {
+      "label": "Requirements Toolkit (Beta)",
+      "path": "learning/toolbox/mission-checklist/"
+     },
+     {
+      "label": "Panorama des livrables",
+      "path": "learning/functional-analysis/"
+     },
+     {
+      "label": "Exigences fonctionnelles",
+      "path": "learning/requirements/"
+     },
+     {
+      "label": "Modélisation BPMN",
+      "path": "learning/bpmn/"
+     },
+     {
+      "label": "Tests &amp; recette",
+      "path": "learning/testing-uat/"
+     },
+     {
+      "label": "BD pédagogiques",
+      "path": "learning/comics/"
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "label": "Contact",
+   "path": "contact/"
+  }
+ }
+}
