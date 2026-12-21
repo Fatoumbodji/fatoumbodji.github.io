@@ -15,6 +15,7 @@ window.MISSION_CHECKLIST={
   "hint": "Dans le doute, faites l’action : elle vous permettra de vérifier.",
   "tool1": "Outil lié (à venir) : ",
   "toolN": "Outils liés (à venir) : ",
+  "toolL": "Outil lié : ",
   "start": "Commencez ici",
   "next": "Prochaine action",
   "goto": "Aller au point ",
@@ -48,7 +49,8 @@ window.MISSION_CHECKLIST={
     "Dedans / dehors / à décider plus tard. Dedans = la mission, pas le système. Une ligne = un parcours, avec une phrase qui dit pourquoi.",
     "Faisable ? Objectifs, technologies, existant, délais et budget. Hypothèses (ce qu’on tient pour acquis, à faire confirmer par le client) et risques principaux. Cadre : linéaire ou itératif ? contrat fixe ou exploration ?"
    ],
-   "f": "Cadrer la mission"
+   "f": "Cadrer la mission",
+   "k": {"Cadrer la mission": "../mission-scoping/"}
   },
   {
    "e": "Cadrer",
@@ -59,7 +61,8 @@ window.MISSION_CHECKLIST={
     "Une partie prenante n’est pas toujours un acteur du système.",
     "Un référent par type d’utilisateur."
    ],
-   "f": "Parties prenantes"
+   "f": "Parties prenantes",
+   "k": {"Parties prenantes": "../stakeholders/"}
   },
   {
    "e": "Cadrer",

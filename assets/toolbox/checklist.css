@@ -21,6 +21,7 @@
 .tb .det h3{margin:0 0 4px;font-size:1.05rem}.tb .det p{margin:0 0 6px}.tb .det ul{margin:4px 0 8px;padding-left:20px}
 .tb .hint{background:var(--unsure);border-radius:6px;padding:8px 10px}
 .tb .chip{display:inline-block;background:var(--mint);border-radius:999px;padding:3px 12px;font-size:.86rem}
+.tb .chip a{color:var(--green);font-weight:600;text-decoration:underline}.tb .chip a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .tb .box{margin-top:12px;border:1px dashed var(--line);border-radius:10px;padding:14px 16px;color:var(--muted);font-size:.95rem}.tb .box b{color:var(--ink)}
 .tb .reset{margin-top:8px}.tb .pdfnote{margin-top:12px;font-size:.9rem;color:var(--muted)}
 .tb .print{margin-top:44px}.tb table{width:100%;border-collapse:collapse;font-size:.95rem}

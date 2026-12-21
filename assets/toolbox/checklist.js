@@ -37,7 +37,10 @@ sg.appendChild(m);it.appendChild(sg);
 if(st[k]==="unsure")d.appendChild(el("p","hint",U.hint));
 d.appendChild(el("h3",null,U.act+s.a));d.appendChild(el("p",null,s.d));
 if(s.l.length){var u=el("ul");s.l.forEach(function(x){u.appendChild(el("li",null,x))});d.appendChild(u)}
-d.appendChild(el("span","chip",(s.f.indexOf("·")>-1?U.toolN:U.tool1)+s.f));
+var nm=s.f.split(" · "),lk=s.k||{},nl=nm.filter(function(n){return lk[n]}).length;
+var ch=el("span","chip",nl&&U.toolL?U.toolL:(nm.length>1?U.toolN:U.tool1));
+nm.forEach(function(n,i){if(i)ch.appendChild(document.createTextNode(" · "));if(lk[n]){var a=el("a",null,n);a.href=lk[n];ch.appendChild(a)}else ch.appendChild(document.createTextNode(n))});
+d.appendChild(ch);
 it.appendChild(d);list.appendChild(it)});
 bar.style.width=(n*100/S.length)+"%";mt.setAttribute("aria-valuenow",n);
 ct.textContent=n+" "+(n>1?U.pts:U.pt)+" "+U.sur+" "+S.length+" "+U.faits;
