@@ -70,7 +70,8 @@ window.MISSION_CHECKLIST={
    "a": "Lister les sources d’exigences",
    "d": "Ce que personne ne dit : lois, normes, documents, système existant, anciennes exigences, fonctionnement actuel du domaine. Notez si chacune est à jour.",
    "l": [],
-   "f": "Les sources d’exigences"
+   "f": "Les sources d’exigences",
+   "k": {"Les sources d’exigences": "../requirement-sources/"}
   },
   {
    "e": "Cadrer",

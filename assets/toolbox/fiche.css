@@ -24,15 +24,10 @@
 .fiche ul.errors li,.fiche ul.checks li,.fiche ol li{margin:0 0 .4rem}
 .fiche dl.gloss dt{font-weight:600;color:var(--ink);margin-top:1rem}
 .fiche dl.gloss dd{margin:.15rem 0 0}
-.fiche .tip{font-size:.9rem;color:var(--muted);border-left:3px solid var(--border);padding-left:.6rem}.fiche .tip ul{margin:.2rem 0 0;padding-left:1.1rem}.fiche .tip p{margin:0 0 .2rem}.fiche .term{position:relative;border-bottom:1px dashed var(--accent);cursor:help;color:inherit}
-.fiche .tipbox{display:none;position:absolute;left:0;bottom:calc(100% + 6px);z-index:20;width:17rem;max-width:80vw;background:var(--deep);color:#fff;font-size:.85rem;font-weight:400;line-height:1.4;padding:.55rem .7rem;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.fiche .term:hover .tipbox,.fiche .term:focus .tipbox,.fiche .term:focus-within .tipbox{display:block}
-.fiche .term:focus{outline:3px solid #8a5a00;outline-offset:2px}
-.fiche .small{font-size:.9rem;color:var(--muted)}
+.fiche .tip{font-size:.9rem;color:var(--muted);border-left:3px solid var(--border);padding-left:.6rem}.fiche .tip ul{margin:.2rem 0 0;padding-left:1.1rem}.fiche .tip p{margin:0 0 .2rem}.fiche .small{font-size:.9rem;color:var(--muted)}
 .fiche a:focus-visible,.fiche .twrap:focus-visible{outline:3px solid #8a5a00;outline-offset:2px}
 .fiche .back{margin-top:2rem}
 @media(max-width:700px){
-.fiche .tipbox{position:static;width:auto;max-width:none;margin:.3rem 0}
 .fiche .use{grid-template-columns:1fr}
 .fiche table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .fiche table.stack tr{display:block;border:1px solid var(--border);border-radius:8px;margin:0 0 .8rem;overflow:hidden}

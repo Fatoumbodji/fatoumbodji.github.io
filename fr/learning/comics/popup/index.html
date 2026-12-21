@@ -124,7 +124,7 @@ why:["Parce que Bienvenu est notre superutilisateur. Il administre volontairemen
 const T={
 t:["Un <em>popup</em> de bienvenue… mais où ?","A welcome <em>popup</em>… but where?"],
 st:["Pourquoi faut-il clarifier un besoin avant de développer ?","Why must a requirement be clarified before development?"],
-nt:["","Note: the original comic is in French. Dialogues are shown in English below each panel."],
+nt:["Dans cette histoire, le professeur est le client (la MOA) et les trois élèves forment l’équipe qui réalise (la MOE).","Note: the original comic is in French. Dialogues are shown in English below each panel. In this story, the teacher is the client (MOA) and the three students are the delivery team (MOE)."],
 trs:["Transcription complète","Full transcript"],
 ret:["À retenir :","Key takeaways:"],
 li:[["Comprendre le besoin","Préciser les utilisateurs concernés","Définir le déclencheur et le résultat attendu"],["Understand the need","Identify the users concerned","Define the trigger and the expected result"]],
@@ -140,7 +140,7 @@ document.documentElement.lang=L?"en":"fr";
 document.getElementById("t").innerHTML=t("t");
 document.getElementById("st").textContent=t("st");
 document.getElementById("nt").textContent=t("nt");
-document.getElementById("nt").hidden=!L;
+document.getElementById("nt").hidden=!t("nt");
 document.title=document.getElementById("t").textContent;
 let h="",tr="";
 for(const p of P){
