@@ -42,11 +42,11 @@ window.MISSION_CHECKLIST={
    "a": "Cadrer la mission",
    "d": "Écrivez le problème, l’objectif visé, ce que la mission traite ou non, et vérifiez que c’est faisable.",
    "l": [
-    "Pourquoi : un problème (une idée générale de solution est acceptable, pas les écrans). Demandée par qui, pourquoi maintenant ?",
-    "Objectif métier, porté par le client (la MOA) : résultat, indicateur chiffré, juge. L’analyste le fait confirmer, il ne le garantit pas.",
+    "Pourquoi : décrivez le problème ou l’opportunité et le résultat attendu, sans nommer la solution. Si une piste est déjà envisagée (par exemple « une formule payante »), notez-la à part comme une hypothèse à tester. Demandée par qui, pourquoi maintenant ?",
+    "Objectif métier, porté par le client (la MOA) : résultat, indicateur chiffré (mesuré quand et comment ?), juge. L’analyste le fait confirmer, il ne le garantit pas.",
     "Ma réussite : exigences validées, faisables, testables, reliées à l’objectif. Qui jugera mon travail ?",
     "Dedans / dehors / à décider plus tard. Dedans = la mission, pas le système. Une ligne = un parcours, avec une phrase qui dit pourquoi.",
-    "Faisable ? Objectifs, technologies, existant, délais et budget. Cadre : linéaire ou itératif ? contrat fixe ou exploration ?"
+    "Faisable ? Objectifs, technologies, existant, délais et budget. Hypothèses (ce qu’on tient pour acquis, à faire confirmer par le client) et risques principaux. Cadre : linéaire ou itératif ? contrat fixe ou exploration ?"
    ],
    "f": "Cadrer la mission"
   },
@@ -84,11 +84,12 @@ window.MISSION_CHECKLIST={
    "e": "Élucider",
    "t": "Besoins recueillis auprès de chacun et dans chaque source",
    "a": "Choisir une technique d’élucidation",
-   "d": "Selon la situation : entretien, atelier, questionnaire, observation, analyse de documents, prototype, scénarios d’usage.",
+   "d": "Choisissez la technique selon la situation, puis faites relire vos notes.",
    "l": [
-    "Combinez plusieurs techniques ; ne choisissez pas par habitude",
-    "Cherchez le non-dit : ce qui paraît évident n’est jamais dit",
-    "Trois types d’exigences : fonctionnelles (données comprises), qualité (performance, sécurité, fiabilité…), contraintes. Les deux derniers sont souvent oubliés. Et les cas d’erreur."
+    "Choisir la technique selon la situation (voir l’arbre de choix) ; en combiner plusieurs, sans choisir par habitude",
+    "Chercher le non-dit et les cas d’erreur (observation, étude de l’existant, scénarios d’usage)",
+    "Quatre types d’exigences à interroger : fonctionnelles (données comprises), qualité, contraintes, transition (formation, reprise de données, continuité de service)",
+    "Faire relire les notes par les personnes interrogées avant d’analyser"
    ],
    "f": "Quelle technique d’élucidation ? · Exigences de qualité et contraintes"
   },
@@ -148,7 +149,8 @@ window.MISSION_CHECKLIST={
     "Client (MOA) : elles répondent au besoin et apporteront l’effet attendu ; les hypothèses sur le contexte sont raisonnables",
     "Développeurs : faisables et estimables dans les délais et le budget",
     "Testeurs : vérifiables, accord sur l’activité de test",
-    "Chaque exigence a un critère d’acceptation (étant donné, quand, alors)"
+    "Chaque exigence a un critère d’acceptation (étant donné, quand, alors)",
+    "La formalité de l’accord dépend du cadre : un message suffit en agile ; une procédure formelle si le secteur est réglementé"
    ],
    "f": "Vérifier et valider"
   },
@@ -159,17 +161,18 @@ window.MISSION_CHECKLIST={
    "d": "Reliez chaque exigence à son origine et à ses tests ; conservez une version de référence (document ou backlog).",
    "l": [
     "Liens : besoin d’origine, exigences générales et détaillées, exigences dépendantes, conception et code, tests",
-    "Un changement s’analyse avant d’être accepté ; ses liens sont « à revérifier » jusqu’à contrôle"
+    "Un changement s’analyse avant d’être accepté ; ses liens sont « à revérifier » jusqu’à contrôle",
+    "Gardez les exigences à jour après la livraison"
    ],
    "f": "Matrice de traçabilité · Demande de changement"
   }
  ],
  "W": [
-  "le problème et l’objectif métier (indicateur, juge) sont écrits, les trois listes remplies, la faisabilité vérifiée, et le commanditaire a relu",
+  "le problème et l’objectif métier (indicateur, juge) sont écrits, les trois listes remplies, la faisabilité vérifiée, les hypothèses notées, et le commanditaire a confirmé par écrit (un message suffit)",
   "tableau des parties prenantes (rôle, attentes, intérêts), décideurs identifiés",
   "liste des sources non humaines, avec leur état de mise à jour",
   "liste des acteurs et schéma de contexte tracé",
-  "chaque partie prenante et chaque source consultée, besoins notés (qualités et cas d’erreur compris)",
+  "chaque partie prenante et chaque source consultée, besoins notés (qualités et cas d’erreur compris) ; notes relues par les personnes interrogées",
   "contradictions tranchées et documentées",
   "exigences classées selon des critères connus, avec les participants concernés",
   "chaque exigence suit le modèle ; qualités chiffrées ; mots, unités et formats définis",
@@ -184,7 +187,7 @@ window.MISSION_CHECKLIST={
   ],
   [
    "Si une exigence change :",
-   "mesurer l’impact (documents, code, tests), faire décider, mettre à jour, tracer et informer. Vérifier aussi si un nouvel acteur apparaît, et expliquer la raison du changement à ceux qui sont concernés."
+   "mesurer l’impact (documents, code, tests), faire décider, mettre à jour, tracer et informer. Vérifier aussi si un nouvel acteur apparaît, et expliquer la raison du changement à ceux qui sont concernés. Relire aussi la fiche de cadrage si l’objectif, le périmètre ou le budget change."
   ]
  ],
  "printBox": [
@@ -194,7 +197,7 @@ window.MISSION_CHECKLIST={
   ],
   [
    "Si une exigence change :",
-   "mesurer l’impact (documents, code, tests), faire décider, mettre à jour, tracer et informer. Vérifier aussi si un nouvel acteur apparaît, et expliquer la raison du changement à ceux qui sont concernés."
+   "mesurer l’impact (documents, code, tests), faire décider, mettre à jour, tracer et informer. Vérifier aussi si un nouvel acteur apparaît, et expliquer la raison du changement à ceux qui sont concernés. Relire aussi la fiche de cadrage si l’objectif, le périmètre ou le budget change."
   ]
  ]
 };
