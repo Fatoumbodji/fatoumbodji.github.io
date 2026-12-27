@@ -36,8 +36,14 @@ def blocks(path):
     c = CFG[lang]
     nav = f'<li><a class="top-link" href="{L or "./"}">{c["home"]}</a></li>'
     foot = ''
+    # La rubrique active est celle dont le chemin correspondant est le plus précis.
+    found = [(len(m), n) for n, it in enumerate(c['items']) for m in [it['path']] + it.get('match', []) if here.startswith(m)]
+    current = max(found)[1] if found else None
     for i, it in enumerate(c['items']):
-        act = ' active' if here.startswith(tuple([it['path']] + it.get('match', []))) else ''
+        act = ' active' if i == current else ''
+        if not it['children']:
+            nav += f'<li{" class=\"active\"" if act else ""}><a class="top-link" href="{L}{it["path"]}">{it["label"]}</a></li>'
+            continue
         kids = ''.join(f'<li><a href="{L}{k["path"]}">{k["label"]}</a></li>' for k in it['children'])
         nav += (f'<li class="has-sub{act}"><a class="top-link" href="{L}{it["path"]}">{it["label"]}</a>'
                 f'<button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub{i}" '

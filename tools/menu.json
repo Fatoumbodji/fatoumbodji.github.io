@@ -6,69 +6,7 @@
   "lang_label": "Language",
   "items": [
    {
-    "label": "Expertise &amp; Projects",
-    "path": "about/",
-    "children": [
-     {
-      "label": "Professional Profile",
-      "path": "about/"
-     },
-     {
-      "label": "Product &amp; Digital Delivery",
-      "path": "about/delivery/"
-     },
-     {
-      "label": "Business Analysis",
-      "path": "about/business-analysis/"
-     },
-     {
-      "label": "AI &amp; Software Engineering",
-      "path": "about/ai-software/"
-     },
-     {
-      "label": "Projects",
-      "path": "projects/"
-     },
-     {
-      "label": "Professional Experience",
-      "path": "about/experience/"
-     },
-     {
-      "label": "About This Website",
-      "path": "about/this-site/"
-     }
-    ],
-    "match": [
-     "projects/"
-    ]
-   },
-   {
-    "label": "Research &amp; Insights",
-    "path": "research/",
-    "children": [
-     {
-      "label": "Scientific Publications",
-      "path": "research/publications/"
-     },
-     {
-      "label": "Research Projects",
-      "path": "research/research-projects/"
-     },
-     {
-      "label": "Events &amp; Insights",
-      "path": "research/events/"
-     },
-     {
-      "label": "Articles &amp; Reflections",
-      "path": "research/articles/"
-     }
-    ],
-    "match": [
-     "insights/"
-    ]
-   },
-   {
-    "label": "Resources &amp; Comics",
+    "label": "Resources",
     "path": "learning/",
     "children": [
      {
@@ -86,7 +24,34 @@
      {
       "label": "Comics",
       "path": "learning/comics/"
+     },
+     {
+      "label": "Articles &amp; Reflections",
+      "path": "research/articles/"
      }
+    ],
+    "match": [
+     "insights/",
+     "research/articles/"
+    ]
+   },
+   {
+    "label": "About",
+    "path": "about/this-site/",
+    "children": [
+     {
+      "label": "About this site",
+      "path": "about/this-site/"
+     },
+     {
+      "label": "About me",
+      "path": "about/"
+     }
+    ],
+    "match": [
+     "about/",
+     "projects/",
+     "research/"
     ]
    }
   ],
@@ -102,69 +67,7 @@
   "lang_label": "Langue",
   "items": [
    {
-    "label": "Expertise &amp; Projets",
-    "path": "about/",
-    "children": [
-     {
-      "label": "Profil professionnel",
-      "path": "about/"
-     },
-     {
-      "label": "Product &amp; Digital Delivery",
-      "path": "about/delivery/"
-     },
-     {
-      "label": "Business Analysis",
-      "path": "about/business-analysis/"
-     },
-     {
-      "label": "IA &amp; génie logiciel",
-      "path": "about/ai-software/"
-     },
-     {
-      "label": "Projets",
-      "path": "projects/"
-     },
-     {
-      "label": "Parcours professionnel",
-      "path": "about/experience/"
-     },
-     {
-      "label": "À propos de ce site",
-      "path": "about/this-site/"
-     }
-    ],
-    "match": [
-     "projects/"
-    ]
-   },
-   {
-    "label": "Recherche &amp; Réflexions",
-    "path": "research/",
-    "children": [
-     {
-      "label": "Publications scientifiques",
-      "path": "research/publications/"
-     },
-     {
-      "label": "Projets de recherche",
-      "path": "research/research-projects/"
-     },
-     {
-      "label": "Événements",
-      "path": "research/events/"
-     },
-     {
-      "label": "Articles &amp; réflexions",
-      "path": "research/articles/"
-     }
-    ],
-    "match": [
-     "insights/"
-    ]
-   },
-   {
-    "label": "Ressources &amp; BD",
+    "label": "Ressources",
     "path": "learning/",
     "children": [
      {
@@ -182,7 +85,34 @@
      {
       "label": "BD pédagogiques",
       "path": "learning/comics/"
+     },
+     {
+      "label": "Articles &amp; réflexions",
+      "path": "research/articles/"
      }
+    ],
+    "match": [
+     "insights/",
+     "research/articles/"
+    ]
+   },
+   {
+    "label": "À propos",
+    "path": "about/this-site/",
+    "children": [
+     {
+      "label": "À propos du site",
+      "path": "about/this-site/"
+     },
+     {
+      "label": "À propos de moi",
+      "path": "about/"
+     }
+    ],
+    "match": [
+     "about/",
+     "projects/",
+     "research/"
     ]
    }
   ],
