@@ -62,6 +62,9 @@
       "label": "Articles &amp; Reflections",
       "path": "research/articles/"
      }
+    ],
+    "match": [
+     "insights/"
     ]
    },
    {
@@ -155,6 +158,9 @@
       "label": "Articles &amp; réflexions",
       "path": "research/articles/"
      }
+    ],
+    "match": [
+     "insights/"
     ]
    },
    {
