@@ -24,8 +24,8 @@
 .tb .chip a{color:var(--green);font-weight:600;text-decoration:underline}.tb .chip a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .tb .box{margin-top:12px;border:1px dashed var(--line);border-radius:10px;padding:14px 16px;color:var(--muted);font-size:.95rem}.tb .box b{color:var(--ink)}
 .tb .reset{margin-top:8px}.tb .pdfnote{margin-top:12px;font-size:.9rem;color:var(--muted)}
-.tb .print{margin-top:44px}.tb table{width:100%;border-collapse:collapse;font-size:.95rem}
+.tb .print{margin-top:44px}.tb .print summary{cursor:pointer;border:1.5px solid var(--line);border-radius:10px;padding:10px 16px}.tb .print summary h2{display:inline;margin:0;font-size:1.4rem}.tb .print details[open] summary{margin-bottom:14px}.tb .print summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}.tb table{width:100%;border-collapse:collapse;font-size:.95rem}
 .tb th,.tb td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.tb .twrap{overflow-x:auto}
 .tb button:focus-visible,.tb .twrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}.tb .next button:focus-visible{outline-color:#fff}
 @media(prefers-reduced-motion:reduce){.tb *{transition:none!important}}
-@media print{.site-header,.site-footer,.skip,.banner nav,.banner p,.tb-beta,.tb .interactive,.tb .pdfnote,.tb .pending,.tb noscript{display:none!important}.banner{background:#fff!important;color:#000!important;padding:0!important}.banner h1{color:#000!important}.tb{--line:#000;--muted:#000;--ink:#000}.tb .box{border:1px solid #000;color:#000}.tb .print{margin-top:0}}
+@media print{.site-header,.site-footer,.skip,.banner nav,.banner p,.tb-beta,.tb .interactive,.tb .pdfnote,.tb .pending,.tb noscript{display:none!important}.banner{background:#fff!important;color:#000!important;padding:0!important}.banner h1{color:#000!important}.tb{--line:#000;--muted:#000;--ink:#000}.tb .box{border:1px solid #000;color:#000}.tb .print{margin-top:0}.tb .print summary{list-style:none;border:0;padding:0}.tb .print summary::-webkit-details-marker{display:none}}
