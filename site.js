@@ -65,7 +65,7 @@
   var form = document.getElementById('contact-form');
   if (form) {
     var topic = new URLSearchParams(location.search).get('topic');
-    if (['professional', 'consulting', 'training', 'research'].indexOf(topic) > -1) form.elements.topic.value = topic;
+    if (['content', 'research', 'professional'].indexOf(topic) > -1) form.elements.topic.value = topic;
     var status = document.getElementById('form-status');
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();

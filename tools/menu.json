@@ -84,24 +84,16 @@
     "path": "learning/",
     "children": [
      {
-      "label": "Requirements Toolkit (Beta)",
-      "path": "learning/toolbox/mission-checklist/"
+      "label": "Learning paths",
+      "path": "learning/#paths"
      },
      {
-      "label": "Deliverables Overview",
-      "path": "learning/functional-analysis/"
+      "label": "Guides and programmes",
+      "path": "learning/#guides"
      },
      {
-      "label": "Functional Requirements",
-      "path": "learning/requirements/"
-     },
-     {
-      "label": "Process Modelling (BPMN)",
-      "path": "learning/bpmn/"
-     },
-     {
-      "label": "Testing &amp; UAT",
-      "path": "learning/testing-uat/"
+      "label": "Toolkit (beta)",
+      "path": "learning/#toolkit"
      },
      {
       "label": "Comics",
@@ -200,24 +192,16 @@
     "path": "learning/",
     "children": [
      {
+      "label": "Parcours",
+      "path": "learning/#paths"
+     },
+     {
+      "label": "Guides et programmes",
+      "path": "learning/#guides"
+     },
+     {
       "label": "Boîte à outils (bêta)",
-      "path": "learning/toolbox/mission-checklist/"
-     },
-     {
-      "label": "Panorama des livrables",
-      "path": "learning/functional-analysis/"
-     },
-     {
-      "label": "Exigences fonctionnelles",
-      "path": "learning/requirements/"
-     },
-     {
-      "label": "Modélisation BPMN",
-      "path": "learning/bpmn/"
-     },
-     {
-      "label": "Tests &amp; recette",
-      "path": "learning/testing-uat/"
+      "path": "learning/#toolkit"
      },
      {
       "label": "BD pédagogiques",

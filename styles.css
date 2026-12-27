@@ -169,3 +169,10 @@ input,select,textarea{font:inherit;width:100%;padding:.6rem .7rem;border:1px sol
 .comic .cols .ch{max-width:100%}
 @media(max-width:360px){.comic .cols{grid-template-columns:minmax(0,1fr)}.comic .scr{margin-inline:0}.comic{padding-inline:.7rem}}
 .comic .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Accessibilité : focus clavier contrasté sur fond clair et sur fond foncé */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #8a5a00;outline-offset:2px}
+.site-header :focus-visible,.hero :focus-visible,.banner :focus-visible,.site-footer :focus-visible{outline-color:var(--gold)}
+@media (min-width:1101px){.site-header .sub a:focus-visible{outline-color:#8a5a00}}
+/* BD : aucun débordement sur petit écran */
+@media (max-width:699px){#m.grid{grid-template-columns:minmax(0,1fr)}}
