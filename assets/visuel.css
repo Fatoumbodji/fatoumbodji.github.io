@@ -1,0 +1,38 @@
+/* Récits visuels : deux langages (A « deux rives », B « ligne de cadrage ») */
+.va{--lab:#1f2a5a;--biz:#c8641e;margin:2.2rem 0;border:2px solid var(--lab);border-radius:4px;overflow:hidden;background:#fbf7ee;font-size:.95rem;line-height:1.4}
+.va svg{display:block;width:100%;height:auto}.va ol{list-style:none;margin:0;padding:0}
+.va li{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--lab)}
+.va li>div{padding:.9rem .8rem}.va li>div+div{background:#fbe6d3}
+.va b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--lab)}.va div+div b{color:#8a3f0c}
+.va q{display:block;font-family:var(--serif);font-size:1.25rem;font-style:italic;margin-top:.3rem}
+.va figcaption{background:var(--lab);color:#fff;padding:1rem;text-align:center;font-size:1.05rem}
+.vb{margin:0 0 2.5rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1rem 0}
+.vb summary{cursor:pointer;font:600 1.5rem var(--serif);color:var(--accent)}.vb summary span{font:400 .9rem var(--sans);color:var(--muted)}.vb[open] summary span{display:none}
+.vb .io{margin:1rem 0 .5rem;color:var(--muted);font-size:.95rem}
+.vb ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.vb li{counter-increment:s;display:grid;grid-template-columns:3.5rem minmax(0,1fr) minmax(0,15rem);grid-template-rows:auto 1fr;gap:0 1.4rem;padding:1.3rem 0;border-top:1px solid var(--border)}
+.vb li::before{content:"0" counter(s);font:italic 2.1rem/1 var(--serif);color:#9a6a3c;grid-row:span 2}
+.vb h3{font:600 1.3rem/1.2 var(--serif);margin:0;grid-column:2}.vb li p{margin:.3rem 0 0;grid-column:2}
+.vb li .ex{grid-column:3;grid-row:1/span 2;margin:0;font:italic 1.05rem/1.45 var(--serif);color:var(--accent)}
+.vb .ex::before{content:"Exemple";display:block;font:700 .68rem var(--sans);font-style:normal;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.3rem}
+.vb .note{margin-top:.6rem}
+@media(max-width:700px){.vb li{grid-template-rows:none;grid-template-columns:2.6rem minmax(0,1fr);gap:0 .8rem}.vb li .ex{grid-column:2;grid-row:auto;margin-top:.7rem}}
+.va q:lang(fr){quotes:"« " " »"}
+
+.vc{margin:1.2rem 0 0}.vc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.vc li{border:3px solid #1f2a5a;border-radius:4px;background:#fbf7ee;padding:.8rem;margin:0;display:flex;flex-direction:column;justify-content:flex-end;color:#1c1412}
+.vc .cap{margin:0 0 auto;padding-bottom:.6rem;font-weight:700;color:#8a3f0c;font-size:.9rem}.vc .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.vc .think{position:relative;padding:1.5rem 1.8rem;text-align:center;font-style:italic;font-size:.9rem;line-height:1.35;margin:0}
+.vc .think svg{position:absolute;inset:0;width:100%;height:100%;z-index:0}.vc .think span.t{position:relative}
+.vc .dots{height:34px;position:relative;margin:2px 0 0}.vc .dots i{position:absolute;background:#fff;border:2px solid #1f2a5a;border-radius:50%}
+.vc .dots i:nth-child(1){width:16px;height:16px;top:0;right:88px}.vc .dots i:nth-child(2){width:11px;height:11px;top:14px;right:72px}.vc .dots i:nth-child(3){width:7px;height:7px;top:25px;right:60px}
+.vc .L .dots i:nth-child(1){right:auto;left:88px}.vc .L .dots i:nth-child(2){right:auto;left:72px}.vc .L .dots i:nth-child(3){right:auto;left:60px}
+.vc .row{display:flex;align-items:flex-start;gap:18px;justify-content:flex-end}.vc .L .row{flex-direction:row-reverse}
+.vc .row svg{width:76px;flex:none;height:auto}
+.vc .say{position:relative;flex:1;margin:14px 0 0;background:#fff;border:2px solid #1f2a5a;border-radius:24px;padding:.7rem .9rem;text-align:center;font-size:.95rem;line-height:1.35}
+.vc .say::before,.vc .say::after{content:"";position:absolute;top:20px;left:100%;border-style:solid;border-width:8px 0 8px 18px;border-color:transparent transparent transparent #1f2a5a}
+.vc .say::after{border-width:5px 0 5px 13px;top:23px;border-left-color:#fff;margin-left:-1px}
+.vc .L .say::before,.vc .L .say::after{left:auto;right:100%;border-width:8px 18px 8px 0;border-color:transparent #1f2a5a transparent transparent}
+.vc .L .say::after{border-width:5px 13px 5px 0;border-right-color:#fff;margin:0 -1px 0 0}
+@media(max-width:600px){.vc ol{grid-template-columns:1fr}}
+.vc-opt{margin-top:3rem;border:2px dashed #1f2a5a;border-radius:10px;padding:1rem 1.2rem}.vc-opt summary{cursor:pointer;font-weight:700;color:#1f2a5a}.vc-opt summary span{display:block;font-weight:400;font-size:.9rem;color:var(--muted);margin-top:.25rem}
