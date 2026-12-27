@@ -37,7 +37,7 @@ def blocks(path):
     nav = f'<li><a class="top-link" href="{L or "./"}">{c["home"]}</a></li>'
     foot = ''
     for i, it in enumerate(c['items']):
-        act = ' active' if here.startswith(it['path']) else ''
+        act = ' active' if here.startswith(tuple([it['path']] + it.get('match', []))) else ''
         kids = ''.join(f'<li><a href="{L}{k["path"]}">{k["label"]}</a></li>' for k in it['children'])
         nav += (f'<li class="has-sub{act}"><a class="top-link" href="{L}{it["path"]}">{it["label"]}</a>'
                 f'<button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sub{i}" '
