@@ -24,15 +24,32 @@
      {
       "label": "Comics",
       "path": "learning/comics/"
+     }
+    ]
+   },
+   {
+    "label": "Reflections",
+    "path": "research/articles/",
+    "match": [
+     "insights/"
+    ],
+    "children": [
+     {
+      "label": "All reflections",
+      "path": "research/articles/"
      },
      {
-      "label": "Articles &amp; Reflections",
-      "path": "research/articles/"
+      "label": "DeepTech translation",
+      "path": "insights/deeptech-translation/"
+     },
+     {
+      "label": "Situational leadership",
+      "path": "insights/situational-leadership/"
+     },
+     {
+      "label": "B2B workflows",
+      "path": "insights/structuring-b2b-workflows/"
      }
-    ],
-    "match": [
-     "insights/",
-     "research/articles/"
     ]
    },
    {
@@ -85,15 +102,32 @@
      {
       "label": "BD pédagogiques",
       "path": "learning/comics/"
+     }
+    ]
+   },
+   {
+    "label": "Réflexions",
+    "path": "research/articles/",
+    "match": [
+     "insights/"
+    ],
+    "children": [
+     {
+      "label": "Toutes les réflexions",
+      "path": "research/articles/"
      },
      {
-      "label": "Articles &amp; réflexions",
-      "path": "research/articles/"
+      "label": "Traduire la DeepTech",
+      "path": "insights/deeptech-translation/"
+     },
+     {
+      "label": "Leadership situationnel",
+      "path": "insights/situational-leadership/"
+     },
+     {
+      "label": "Processus B2B",
+      "path": "insights/structuring-b2b-workflows/"
      }
-    ],
-    "match": [
-     "insights/",
-     "research/articles/"
     ]
    },
    {
