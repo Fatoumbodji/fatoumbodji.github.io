@@ -59,3 +59,17 @@
 .fiche details.pli>summary span{display:block;font-size:.88rem;color:var(--muted)}.fiche details.pli[open]{padding-bottom:1rem}
 
 .ve.vf figcaption{font:600 1.5rem var(--serif);color:var(--accent);text-align:center}.ve.vf .map{margin-bottom:.4rem}.ve.vf .map i{margin:.4rem 0 0}
+
+.bp .g{display:grid;grid-template-columns:minmax(0,21rem) minmax(0,1fr);gap:1.5rem;align-items:start;margin:1.2rem 0}
+.bp svg{display:block;width:100%;height:auto;margin:auto;font:13px var(--sans);text-anchor:middle}
+.bp dl{margin:0}.bp dt{font:600 1.05rem var(--serif);color:var(--accent);margin-top:.9rem;border-top:3px solid var(--gold);padding-top:.5rem}.bp dd{margin:.2rem 0 0;font-size:.93rem}
+@media(max-width:900px){.bp .g{grid-template-columns:minmax(0,1fr)}.bp svg{max-width:21rem}}
+.ct{margin:0 0 2.5rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1rem 0}.ct summary{cursor:pointer;font:600 1.5rem var(--serif);color:var(--accent)}.ct summary span{display:block;font:400 .88rem var(--sans);color:var(--muted);margin-top:.2rem}.ct[open] summary span{display:none}.ct .sc{margin-top:1rem}
+.ct .sc{overflow-x:auto;border:1px solid #9aa79f;border-radius:4px}.ct table{border-collapse:collapse;width:100%;font-size:.84rem;line-height:1.45;margin:0;background:#fff;color:#1c1412}
+.ct th,.ct td{border:1px solid #cfd6d1;padding:.55rem .5rem;text-align:left;vertical-align:top}.ct th{background:#1a4d38;color:#fff;font-weight:600}
+.ct td:first-child{font-weight:700;white-space:nowrap}.ct td b{background:#a4261d;color:#fff;border-radius:4px;padding:.1rem .5rem}
+@media(max-width:900px){.ct table,.ct tbody,.ct tr,.ct td{display:block;min-width:0}.ct thead{display:none}.ct td{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.6rem;border-width:0 0 1px}.ct td::before{content:attr(data-l);font-weight:700;color:#1a4d38}.ct td:first-child{white-space:normal}}
+.vg .st{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.2rem;counter-reset:e}
+.vg .st>li{border-top:3px solid var(--gold);padding-top:.5rem}.vg .st b{font:600 1.1rem var(--serif);color:var(--accent)}
+.vg .st ul{list-style:none;margin:.4rem 0 0;padding:0}.vg .st ul li{margin:.35rem 0;font-size:.92rem;line-height:1.4}
+@media print{.vg{display:none}}
